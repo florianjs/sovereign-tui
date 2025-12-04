@@ -1,0 +1,35 @@
+/* Sovereign TUI - Main Stylesheet */
+
+/* Global styles */
+Screen {
+    background: $surface;
+}
+
+/* Welcome banner */
+#welcome-banner {
+    width: 100%;
+    height: auto;
+    content-align: center middle;
+    text-align: center;
+    margin: 2 4;
+    padding: 1 2;
+    border: heavy $primary;
+    background: $surface;
+    color: $text;
+}
+
+WelcomeWidget {
+    width: 100%;
+    height: 100%;
+    align: center middle;
+}
+
+/* Header customization */
+Header {
+    background: $primary;
+}
+
+/* Footer customization */
+Footer {
+    background: $primary-darken-2;
+}
