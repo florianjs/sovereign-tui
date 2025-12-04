@@ -1,3 +1,5 @@
+# This is a WIP
+
 # 👑 Sovereign TUI
 
 A robust, immersive Terminal User Interface (TUI) for a **Kingdom Management Simulation**.
@@ -27,7 +29,7 @@ Built with [Textual](https://textual.textualize.io/) for a rich, responsive term
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/sovereign-tui.git
+git clone https://github.com/florianjs/sovereign-tui.git
 cd sovereign-tui
 
 # Create virtual environment
